@@ -1,0 +1,46 @@
+{
+ "repo": "../vaelos-silicon",
+ "limit": 800,
+ "questions": [
+  {
+   "question": "Why does Steam stay in the Dock after quitting, and how do the scripts deal with it?",
+   "commit": "8573a8deca30a2ac662e8aaedd47892144bd21f6"
+  },
+  {
+   "question": "What happens on a Mac without Rosetta?",
+   "commit": "60da803c963e7baf0d5cf571790218033d82345d"
+  },
+  {
+   "question": "Where does setup look for the Whisky app, and how are its downloads checked?",
+   "commit": "103531c785c7e02eebf7f180b638f78406c21ef1"
+  },
+  {
+   "question": "Which entitlement does the hardened runtime keep, and why only that one?",
+   "commit": "f5b7d297dbff65222cea0e3b3c50274b4042695d"
+  },
+  {
+   "question": "How does the app analyse microphone quality?",
+   "commit": "7fbdb5ec94fa62b45ba2813d267d6bcad8fe91b8"
+  },
+  {
+   "question": "How are Bluetooth microphones detected?",
+   "commit": "9ae726e2ea492625fa5f6aa9d218eadeaaec93e8"
+  },
+  {
+   "question": "What security headers does the website send?",
+   "commit": "fdadac1d5e14d7c26dcb57444eed6711898daa5b"
+  },
+  {
+   "question": "How small a phone screen does the site support?",
+   "commit": "2870673e230451a98853829bf82ee17366415917"
+  },
+  {
+   "question": "How is the DMG packaged for release?",
+   "commit": "f78ef167c0f4de02fcec213740c657f8868e2dbb"
+  },
+  {
+   "question": "How are benchmarks made repeatable?",
+   "commit": "dd5e0065132e35f25a1b82ac301897716bba8feb"
+  }
+ ]
+}

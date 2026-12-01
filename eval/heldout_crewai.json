@@ -1,0 +1,86 @@
+{
+ "repo": "../crewAI",
+ "limit": 800,
+ "questions": [
+  {
+   "question": "How is an uploaded skill bundle stopped from writing files outside its folder through links?",
+   "commit": "fac3e3579bd50ea186a20c23973b3f52795bb470"
+  },
+  {
+   "question": "Why doesn't the stdio MCP transport hand every one of my environment variables to the subprocess?",
+   "commit": "2e36f06732eb945d414d7d78de6b2044b3fc50cc"
+  },
+  {
+   "question": "When a tool meant to return its result directly gets blocked by a hook, what came back as the final answer before this was fixed?",
+   "commit": "095f7969228f1f482b99629afb88cd1059a6869d"
+  },
+  {
+   "question": "Why were tool calls lost when the model's response also had text in it?",
+   "commit": "9f132350379bd91ce53e8f69626042d091a36621"
+  },
+  {
+   "question": "Which Gemini-specific field was being dropped from streamed tool calls?",
+   "commit": "48f391092c753ee056ece89c307f4ffe0bf9dbf6"
+  },
+  {
+   "question": "Why is strict mode no longer passed to Bedrock's Converse API?",
+   "commit": "94e7d86df19005d03a58c701ab395f38970f4fb5"
+  },
+  {
+   "question": "What safety changes were made to the tool that turns natural language into SQL?",
+   "commit": "ce56472fc3bd2fede0a18d8a562461a3c423d0d4"
+  },
+  {
+   "question": "Why are embedding vectors left out when memory is serialized?",
+   "commit": "bf2f4dbce6ab8e8dfe50c8b17bae45b48dcc1d19"
+  },
+  {
+   "question": "What happened to the code interpreter tool and the code execution parameters?",
+   "commit": "e64b37c5fc8336878d6f555a8552ad9a9ea95837"
+  },
+  {
+   "question": "Why was the wrapper around stdout and stderr taken out?",
+   "commit": "b23b2696fe0572d4db1e8bf4e03156d6189f5db6"
+  },
+  {
+   "question": "When a checkpoint is restored, what happens to a custom LLM subclass?",
+   "commit": "50b9c0227228d4994df97bb73cf8c14abf8b56f1"
+  },
+  {
+   "question": "Why did installing crewai as a uv tool stop exposing the command-line entry point?",
+   "commit": "68cdd44520f8a359281380c365064fba572aa03d"
+  },
+  {
+   "question": "Which gitpython security advisory led to a version bump?",
+   "commit": "e25f6538a889b1f354914e23c99becbd17512d9e"
+  },
+  {
+   "question": "Why were the LLM classes moved onto a different base class?",
+   "commit": "6c7ea422e73f10c187fba75335d9442b84fd579a"
+  },
+  {
+   "question": "How are self-referencing JSON schemas coming from MCP servers handled?",
+   "commit": "63fc2e7588294b346daef9dcb216273541399b9f"
+  },
+  {
+   "question": "How does spec generation decide which BaseTool fields to leave out now?",
+   "commit": "1ae237a287304cdc72605db56d0a24fdc5e8c110"
+  },
+  {
+   "question": "What went wrong with tool result histories for Claude models served through Snowflake?",
+   "commit": "774fd871a8fa56d9185e696c70b18ef90deb3ec7"
+  },
+  {
+   "question": "Why wasn't the trained agents file used by the replay and test commands?",
+   "commit": "45497478c019a97d1a5f9684ec6eeda53d9289fe"
+  },
+  {
+   "question": "Why could resuming from a checkpoint emit a task started event with no matching end?",
+   "commit": "306f5989b455e047fe745802afa92163743d505d"
+  },
+  {
+   "question": "Why were streamed tool calls missing when no available functions were passed in?",
+   "commit": "eefe0e42ac9bf0eacf52cf8e28639bb3a35c01d3"
+  }
+ ]
+}
